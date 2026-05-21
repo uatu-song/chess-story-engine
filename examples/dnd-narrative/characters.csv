@@ -1,0 +1,616 @@
+Email,Character Name,Character JSON,Spells JSON,Timestamp,Arc Summary,Recurring Motifs,Discussion Prompts,Pod Assignment,Editorial Lead
+player11@example.com,Rhogar,"{""Email"":""player11@example.com"",""characterName"":""Rhogar"",""charname"":""Rhogar"",""classlevel"":""Paladin level 1"",""background"":""Soldier"",""playername"":""player11"",""race"":""Dragonborn"",""alignment"":""Chaotic Evil"",""xp"":""0"",""inspiration"":"""",""profbonus"":""2"",""ac"":"""",""speed"":"""",""hpmax"":"""",""hpcurrent"":"""",""hptemp"":"""",""hitdice"":"""",""cp"":""1"",""sp"":""1"",""gp"":""1"",""pp"":""1"",""equipment"":""Chainmail, leather gambeson, shield with holy emblem, and a warhammer"",""proficiencies"":""He knows every language\n\narmor"",""personality"":""He behaves insufferably"",""ideals"":""He believes in heavy racism and mass murders against the westerners"",""bonds"":""Racism"",""flaws"":""He is very dumb"",""features"":""HE ABSOLUTELY HATES WESTERNERS AND WANTS TO START A GENOCIDE AGAINST THEM. \n\nTraits: Dumb, strong, not so charismatic"",""age"":""52"",""height"":""2'1"",""weight"":""1000 pounds"",""eyes"":""golden"",""skin"":""golden"",""hair"":""bald"",""appearance"":""He looks like a fat dragonborn with armor and gold scales"",""allies"":""Military"",""symbol"":""Holy emblem"",""backstory"":""The east"",""addfeatures"":""He knows about the Titus files (Titus is weird)"",""treasure"":""NO"",""attrs"":{""str"":14,""dex"":12,""con"":14,""int"":9,""wis"":9,""cha"":7},""saveProf"":{""wis"":true,""cha"":true},""skillProf"":{""Athletics"":true,""Acrobatics"":true},""passivePerception"":""9"",""initiative"":""+1"",""dSucc"":0,""dFail"":0,""attacks"":[{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""}]}","{""Email"":""player11@example.com"",""spellclass"":""Paladin"",""spellability"":""Strength"",""spellsavedc"":""0"",""spellatkbonus"":""+2"",""cantrips"":["""","""","""","""","""","""","""",""""],""spellLevels"":[{""level"":1,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":""Bless"",""prepared"":true},{""name"":""Command"",""prepared"":true},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":2,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":3,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":4,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":5,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":6,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":7,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":8,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":9,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]}]}",2026-03-19T18:58:14.928Z,"Here is everything your character did, in order, in your own words:
+ 
+ Scene 2 (rolled 6): ""I walk up Lecius, bothering him with complete and utter NONSENSE""
+ 
+ Scene 3 (rolled 18): ""Sleep""
+ 
+ Scene 3 (rolled 6): ""I try to whisper to myself""
+ 
+ Scene 4 (rolled 3): ""I try to hold in my big, fat dookie""
+ 
+ Scene 6 (rolled 14): ""rhogar lets all his waste out (very very very very very very very very very very very very very big dookie)""
+ 
+ Scene 7 (rolled 17): ""I ATTEMPT to yell abnormally loud for the reason to find other people""
+ 
+ Scene 11 (rolled 9): ""Rhogar attempts to yell ""I love communism"" like 200 times""
+ 
+ Scene 12 (rolled 19): ""Rhogar attempts to thrash wildly at the mermaids (he is going insane don't question him)""
+ 
+ Scene 13 (rolled 4): ""Rhogar attempts to thrash wildly at the repeplelelermaids""","Read your actions above. What objects, words, or kinds of moves do you see come up more than once? Write them here, or notice them and remember them.","Read your actions above as if you're reading a story someone else wrote. Then answer any of these that help you think:
+ 
+ 1. Which of your actions do you remember best? What was your character feeling when you wrote it?
+ 
+ 2. Which action surprised you when you read it back? Why?
+ 
+ 3. Who else was in the scene when each of these happened? What were they doing that you reacted to?
+ 
+ 4. What did your character want at the start of the campaign? Did that change by the end?
+ 
+ 5. What's a moment that happened in the campaign that you didn't write down in an action, but you remember? Maybe you were laughing, or surprised, or thinking something your character couldn't say out loud.
+ 
+ 6. If you had to give your character's whole arc a one-sentence summary, what would it be?
+ 
+ 7. What's one scene you'd want to write about first?",Book 1,False
+player04@example.com,Arca Productum,"{""Email"":""player04@example.com"",""characterName"":""Arca Productum"",""charname"":""Arca Productum"",""classlevel"":""Ranger 1"",""background"":""Homeless Kitten"",""playername"":""Evie"",""race"":""Tabaxi"",""alignment"":""Chaotic Neutral"",""xp"":""0"",""inspiration"":"""",""profbonus"":""2"",""ac"":"""",""speed"":"""",""hpmax"":""18"",""hpcurrent"":""18"",""hptemp"":"""",""hitdice"":""1D8"",""cp"":"""",""sp"":"""",""gp"":"""",""pp"":"""",""equipment"":""Crochet hook-for stab and craft"",""proficiencies"":""Fluent in Cat and some Human"",""personality"":""Shes very self conscious, and shy"",""ideals"":""No more poor people, especially her peoples"",""bonds"":""She has a connection to animals, because she is one"",""flaws"":""She will do anything for money, and yarn"",""features"":""She can crochet clothing for her and her friends"",""age"":""15"",""height"":""5 foot 2 inch"",""weight"":""105"",""eyes"":""Blue and Yellow"",""skin"":""*fur* orange"",""hair"":""*fur*orange"",""appearance"":""Orange tabby, green cropped sweater and denim shorts. (image in doc)"",""allies"":""Crimson, Vulperia Silentwood"",""symbol"":""n/a"",""backstory"":""Arca grew up very poor. Her parents died when she was 1 year old, after a new litter was born. She had to raise all her siblings while balancing her job and\t\t school. They were exceptionally poor and could hardly afford food. Because of this, when Arca was 15 her family all went their separate ways. Arca wanted to look presentable around others, mainly to be accepted. She spent some of her last moneys on her clothing. "",""addfeatures"":""Crochet!"",""treasure"":""Crochet hook passed down from dead mother"",""attrs"":{""str"":16,""dex"":13,""con"":6,""int"":15,""wis"":9,""cha"":12},""saveProf"":{""int"":false,""str"":true,""dex"":true},""skillProf"":{""Animal Handling"":true,""Acrobatics"":true,""Survival"":true,""Stealth"":true,""Intimidation"":true},""passivePerception"":""9"",""initiative"":""+1"",""dSucc"":0,""dFail"":0,""attacks"":[{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""}]}","{""Email"":""player04@example.com"",""spellclass"":""n/a"",""spellability"":""n/a"",""spellsavedc"":""0"",""spellatkbonus"":""0"",""cantrips"":["""","""","""","""","""","""","""",""""],""spellLevels"":[{""level"":1,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":2,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":3,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":4,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":5,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":6,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":7,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":8,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":9,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]}]}",2026-03-20T18:40:30.337Z,"Here is everything your character did, in order, in your own words:
+ 
+ Scene 2 (rolled 15): ""lots and lots of yarn, for crafting.""
+ 
+ Scene 3 (rolled 13): ""I lay down in my room, wanting my yarn, I go to see if there is anyone with yarn they could spare""
+ 
+ Scene 4 (rolled 11): ""I go and find Crimson, together we are going to go find Vulperia (her adopted daughter, and my *very* good friend)""
+ 
+ Scene 4 (rolled 9): ""I try and find a town with shops, as I NEED yarn""
+ 
+ Scene 5 (rolled 2): ""I walk over to Crimson and Vulperia, hoping I remember where they are""
+ 
+ Scene 6 (rolled 17): ""I lay down on the ground, staring at everyone making sounds that sound like I'm dying. (not really dying just dramatic.....)""
+ 
+ Scene 7 (rolled 2): ""I walk up to one of the weird frog things, and yell ""ARE YOU ALIVE"" whilst staring at it very creepy""
+ 
+ Scene 9 (rolled 14): ""I lick one of the frog things, wanting to see if it taste good... (maybe I could... eat it???)""
+ 
+ Scene 10 (rolled 2): ""I wake up, feeling terrible (remember I ate a frog thing! no regrets..) and go to find crimson and Vulperia! (I'm very scared, I get scared of EVERYTHING)""
+ 
+ Scene 11 (rolled 9): ""I go and find Crimson and Vulperia, sad I keep getting forgotten by them, and ask, what are you doinggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg""","Read your actions above. What objects, words, or kinds of moves do you see come up more than once? Write them here, or notice them and remember them.","Read your actions above as if you're reading a story someone else wrote. Then answer any of these that help you think:
+ 
+ 1. Which of your actions do you remember best? What was your character feeling when you wrote it?
+ 
+ 2. Which action surprised you when you read it back? Why?
+ 
+ 3. Who else was in the scene when each of these happened? What were they doing that you reacted to?
+ 
+ 4. What did your character want at the start of the campaign? Did that change by the end?
+ 
+ 5. What's a moment that happened in the campaign that you didn't write down in an action, but you remember? Maybe you were laughing, or surprised, or thinking something your character couldn't say out loud.
+ 
+ 6. If you had to give your character's whole arc a one-sentence summary, what would it be?
+ 
+ 7. What's one scene you'd want to write about first?",Book 2,True
+player16@example.com,Kiro (and Tie),"{""Email"":""player16@example.com"",""characterName"":""Kiro (and Tie)"",""charname"":""Kiro (and Tie)"",""classlevel"":""Artificer"",""background"":""Artifact collector"",""playername"":""player16"",""race"":""Undead-Mummy"",""alignment"":""Lawful Neutral"",""xp"":"""",""inspiration"":"""",""profbonus"":""2"",""ac"":"""",""speed"":"""",""hpmax"":""12"",""hpcurrent"":""12"",""hptemp"":""0"",""hitdice"":"""",""cp"":"""",""sp"":"""",""gp"":""75"",""pp"":"""",""equipment"":"""",""proficiencies"":"""",""personality"":""Kiro- A unspeaking \""vessel\"" like being, he is the one doing the actions.\nTie- An ancient artifact that is secretly a mimic. Takes on the form of a tie (woahh). They are the one doing the talking."",""ideals"":""Maybe i'll find clues of the past in artifacts"",""bonds"":""Ancient mummy brought back to life"",""flaws"":""The separation of both. Kiro is basically dependent on Tie for speaking."",""features"":""A white haired guy with a bright red tie. Kiro has darker skin that peeks out from his bandages. He wears a suit vest with a trench coat."",""age"":""Idk he's an old fart"",""height"":""6'1 and 58 inches (respectively)"",""weight"":""100 lbs and 30lbs respectively"",""eyes"":""Red"",""skin"":""Dark brown"",""hair"":""white, short"",""appearance"":""Kiro- White hair, covered in bandages blah blah... its in the communal doc"",""allies"":""Tie"",""symbol"":""Eyes"",""backstory"":""The far dry west"",""addfeatures"":""none"",""treasure"":""Tie"",""attrs"":{""str"":14,""dex"":11,""con"":15,""int"":9,""wis"":11,""cha"":12},""saveProf"":{""con"":true,""int"":true},""skillProf"":{""Arcana"":true,""History"":true,""Investigation"":true,""Nature"":true,""Religion"":true},""passivePerception"":""10"",""initiative"":""+0"",""dSucc"":0,""dFail"":0,""attacks"":[{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""}]}",,,"Here is everything your character did, in order, in your own words:
+ 
+ Scene 3 (rolled 6): ""I go give Titus 25 gold yum yum""
+ 
+ Scene 4 (rolled 14): ""I'm just laying in the sand getting the water outta my system""","Read your actions above. What objects, words, or kinds of moves do you see come up more than once? Write them here, or notice them and remember them.","Read your actions above as if you're reading a story someone else wrote. Then answer any of these that help you think:
+ 
+ 1. Which of your actions do you remember best? What was your character feeling when you wrote it?
+ 
+ 2. Which action surprised you when you read it back? Why?
+ 
+ 3. Who else was in the scene when each of these happened? What were they doing that you reacted to?
+ 
+ 4. What did your character want at the start of the campaign? Did that change by the end?
+ 
+ 5. What's a moment that happened in the campaign that you didn't write down in an action, but you remember? Maybe you were laughing, or surprised, or thinking something your character couldn't say out loud.
+ 
+ 6. If you had to give your character's whole arc a one-sentence summary, what would it be?
+ 
+ 7. What's one scene you'd want to write about first?",Supporting,False
+player10@example.com,Shelby Rivers,"{""Email"":""player10@example.com"",""characterName"":""Shelby Rivers"",""charname"":""Shelby Rivers"",""classlevel"":""Wizard"",""background"":""Sage"",""playername"":""player10"",""race"":""Dwarf"",""alignment"":""Lawful Good"",""xp"":"""",""inspiration"":"""",""profbonus"":""2"",""ac"":"""",""speed"":"""",""hpmax"":"""",""hpcurrent"":"""",""hptemp"":"""",""hitdice"":"""",""cp"":"""",""sp"":"""",""gp"":"""",""pp"":"""",""equipment"":"""",""proficiencies"":"""",""personality"":""Sarcastic, funny, kind, annoying, stubborn."",""ideals"":""Following the rules, tradition, and being helpful."",""bonds"":""I am a scholar."",""flaws"":""I can be too arrogant and not listen to others."",""features"":""Wizard, white, brown hair, grey eyes, glasses, always wears a sweater, mostly green. "",""age"":""17"",""height"":""4'10"",""weight"":"""",""eyes"":""Grey"",""skin"":""White"",""hair"":""Brown and medium length"",""appearance"":""White, 4'10, brown hair, grey eyes, glasses"",""allies"":"""",""symbol"":"""",""backstory"":""I came from a rich family, I am a Middler, and I am a scholar."",""addfeatures"":"""",""treasure"":"""",""attrs"":{""str"":14,""dex"":14,""con"":12,""int"":18,""wis"":15,""cha"":16},""saveProf"":{""int"":true,""wis"":true},""skillProf"":{""Animal Handling"":true,""Arcana"":true,""History"":true,""Insight"":true,""Investigation"":true,""Medicine"":true,""Nature"":true,""Perception"":true,""Religion"":true,""Survival"":true},""passivePerception"":""14"",""initiative"":""+2"",""dSucc"":0,""dFail"":0,""attacks"":[{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""}]}",,2026-03-20T19:03:02.835Z,"Here is everything your character did, in order, in your own words:
+ 
+ Scene 4 (rolled 15): ""I see someone in a tree, and I try to find my way to them.""
+ 
+ Scene 4 (rolled 16): ""I leave Sicarius in the sand and I go to get a coconut from the tree.""
+ 
+ Scene 5 (rolled 8): ""I am on a walk and I want to go buy food.""
+ 
+ Scene 5 (rolled 18): ""I shove Max into the sand.""
+ 
+ Scene 5 (rolled 1): ""I see someone giving out free food and got to walk over.""
+ 
+ Scene 6 (rolled 20): ""I follow them inside and I see Max walking away but don't do anything.""
+ 
+ Scene 10 (rolled 5): ""I get up and run out to the shops because I want to eat.""
+ 
+ Scene 13 (rolled 6): ""I decide I want to investigate the dead repelamaids.""
+ 
+ Scene 21 (rolled 20): ""I try to fight the rat.""","Read your actions above. What objects, words, or kinds of moves do you see come up more than once? Write them here, or notice them and remember them.","Read your actions above as if you're reading a story someone else wrote. Then answer any of these that help you think:
+ 
+ 1. Which of your actions do you remember best? What was your character feeling when you wrote it?
+ 
+ 2. Which action surprised you when you read it back? Why?
+ 
+ 3. Who else was in the scene when each of these happened? What were they doing that you reacted to?
+ 
+ 4. What did your character want at the start of the campaign? Did that change by the end?
+ 
+ 5. What's a moment that happened in the campaign that you didn't write down in an action, but you remember? Maybe you were laughing, or surprised, or thinking something your character couldn't say out loud.
+ 
+ 6. If you had to give your character's whole arc a one-sentence summary, what would it be?
+ 
+ 7. What's one scene you'd want to write about first?",Book 2,False
+player07@example.com,Sicarius,"{""Email"":""player07@example.com"",""characterName"":""Sicarius"",""charname"":""Sicarius"",""classlevel"":""Rogue 1"",""background"":""Assassin"",""playername"":""Isaac"",""race"":""High Elf (half vampire)"",""alignment"":""Chaotic Neutral"",""xp"":"""",""inspiration"":"""",""profbonus"":""2"",""ac"":""11"",""speed"":""35 ft"",""hpmax"":""10"",""hpcurrent"":""10"",""hptemp"":"""",""hitdice"":"""",""cp"":"""",""sp"":""70"",""gp"":""94"",""pp"":"""",""equipment"":""Thief's tools, Leather chestplate, black cloth uniform, vial of poison."",""proficiencies"":""proficient with daggers and Elvish and Morse code."",""personality"":""I can be kind of a therapist I guess sometimes"",""ideals"":""the easterners can eat my shorts and the middle people did nothing wrong."",""bonds"":"""",""flaws"":"""",""features"":""I get Dagger proficiency and am good with my hands and tools"",""age"":""25"",""height"":""6'1\"""",""weight"":""135 pounds"",""eyes"":""Red"",""skin"":""White"",""hair"":""Short and brown"",""appearance"":"""",""allies"":""The western assassin's collective (WAC)"",""symbol"":""red circle with black outline with a black dagger drawn in the middle of the red circle."",""backstory"":"""",""addfeatures"":"""",""treasure"":"""",""attrs"":{""str"":10,""dex"":17,""con"":14,""int"":11,""wis"":14,""cha"":7},""saveProf"":{""dex"":true,""int"":true},""skillProf"":{""Stealth"":true,""Sleight of Hand"":true,""Acrobatics"":true,""History"":true,""Arcana"":true,""Investigation"":true,""Nature"":true,""Religion"":true},""passivePerception"":""12"",""initiative"":""+3"",""dSucc"":0,""dFail"":0,""attacks"":[{""n"":""Throw Dagger"",""a"":""+5"",""d"":""1d20""},{""n"":""Sling rock"",""a"":""+5"",""d"":""1d20""},{""n"":""Hide (adds stealth)"",""a"":""+5"",""d"":""1d20""}]}",,2026-05-04T18:49:19.709Z,"Here is everything your character did, in order, in your own words:
+ 
+ Scene 2 (rolled 6): ""I grab a vial of poison and my gold and I also attempt to kill a deer with my knives. all my other stuff is on me already.""
+ 
+ Scene 3 (rolled 2): ""I go and make Zaid mad bc I can""
+ 
+ Scene 4 (rolled 7): ""I go in the forest and climb a tall tree to look for everyone""
+ 
+ Scene 5 (rolled 3): ""I'm going to dig out and find people""
+ 
+ Scene 5 (rolled 19): ""I tell everyone to follow me into the forest and we find the village so we go and say we come in peace""
+ 
+ Scene 8 (rolled 2): ""I go to the shop and ask about the frogs and how much they are worth or what they do""
+ 
+ Scene 10 (rolled 9): ""i ask a guard ""what is happening I'm new here""""
+ 
+ Scene 11 (rolled 6): ""I ask what the frogs are and what they do and if they are hostile. I also eat an apple.""
+ 
+ Scene 12 (rolled 2): ""I will use my Daggers and kill a maid-mer. I will then try to give myself gills with the maid-mer body and I will become fish elf guy (just an elf with gills)""
+ 
+ Scene 13 (rolled 19): ""I buy a 3 month supply of antidepressants""
+ 
+ Scene 14 (rolled 1): ""I go find the high elves from a while ago and we become bruzz. I also start singing wonderwall with all the other high elves""
+ 
+ Scene 16 (rolled 9): ""I take the antideppresents and I go auauauauauauauauauauÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆadwiuoafwhufq uhiaf wcmcwfhouf yummy and turn into a fish that can do a thing where he can split in to 2 smaller fish dudes and also come back together and I go into the building under water""
+ 
+ Scene 18 (rolled 11): ""I pull the 3rd lever.""","Read your actions above. What objects, words, or kinds of moves do you see come up more than once? Write them here, or notice them and remember them.","Read your actions above as if you're reading a story someone else wrote. Then answer any of these that help you think:
+ 
+ 1. Which of your actions do you remember best? What was your character feeling when you wrote it?
+ 
+ 2. Which action surprised you when you read it back? Why?
+ 
+ 3. Who else was in the scene when each of these happened? What were they doing that you reacted to?
+ 
+ 4. What did your character want at the start of the campaign? Did that change by the end?
+ 
+ 5. What's a moment that happened in the campaign that you didn't write down in an action, but you remember? Maybe you were laughing, or surprised, or thinking something your character couldn't say out loud.
+ 
+ 6. If you had to give your character's whole arc a one-sentence summary, what would it be?
+ 
+ 7. What's one scene you'd want to write about first?",Book 2,False
+player12@example.com,crimson,"{""Email"":""player12@example.com"",""characterName"":""crimson"",""charname"":""crimson"",""classlevel"":""fighter"",""background"":""assassin"",""playername"":""player12"",""race"":""vampire"",""alignment"":""Lawful Evil"",""xp"":""0"",""inspiration"":"""",""profbonus"":""2"",""ac"":""0"",""speed"":""30"",""hpmax"":""11"",""hpcurrent"":""12"",""hptemp"":"""",""hitdice"":"""",""cp"":""11"",""sp"":""5"",""gp"":""10"",""pp"":""15"",""equipment"":""a sllito dager two of in her hair dager and knives hidden everywhere a sword and a vile of poison on her belt"",""proficiencies"":""english"",""personality"":""kind sweet and loyal if you know her cold calculating and intimating mercy less on the battle fild in you don't know her as well"",""ideals"":""that bad people should die"",""bonds"":""to kill the muderer of my family and to protcet people like her from losing everything like she did"",""flaws"":""soft cute thing and people younger then her and people who don't have a family"",""features"":""she has blood red eyes red and black hair a rose tattoo on her side two sillto dagers in her hair and a vile of her family's blood as a neckless"",""age"":""18"",""height"":""6"",""weight"":""120"",""eyes"":""blood red"",""skin"":""warm ivory"",""hair"":""red and black"",""appearance"":""blood red eyes red and black hair a rose tattoo on her side sharp fangs "",""allies"":""Friends with Vulperia and Arca."",""symbol"":""a rose tattoo"",""backstory"":""she is from the west one day a week after she turned 18 a eastern can and killed her family and turned her into a vampire from that day one she vowed that she would find her killer and muder him or make him suffer for the rest of his life."",""addfeatures"":""can fly."",""treasure"":""the sillto dagers that belonged two her mom and her sword that was her fathers and the vile of her family's blood"",""attrs"":{""str"":14,""dex"":12,""con"":13,""int"":11,""wis"":15,""cha"":11},""saveProf"":{""str"":true,""dex"":false,""con"":true},""skillProf"":{""Athletics"":true,""Intimidation"":true,""Deception"":true,""Persuasion"":true},""passivePerception"":""12"",""initiative"":""+1"",""dSucc"":0,""dFail"":0,""attacks"":[{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""}]}",,2026-03-20T19:09:14.509Z,"Here is everything your character did, in order, in your own words:
+ 
+ Scene 2 (rolled 8): ""I am gathering supply's like wepeons cloths water food armor and money antidondes for the poisons on my belt as I get rope I realized that I don't have enough and go to the market and see arca getting captured and start to debate to help or not""
+ 
+ Scene 3 (rolled 5): ""Once I get on the boat I would find Arca and we would go share a bunk and room. Once I get settled I would go explore the boat and see if there are any problems or something. and let arca unpack my stuff for me and I see the bandaged man""
+ 
+ Scene 4 (rolled 13): ""I wake up and look around see the mess of people and see my stuff and gather the remaining parts of the ship and see if I can build a camp fire for the night.""
+ 
+ Scene 4 (rolled 8): ""I see Arca and together we go into the forest with supplies and food we cautiously go in and set out to find Vulpira.""
+ 
+ Scene 4 (rolled 16): ""We get with in two feet in the forest and we light a lamp then we hear noise and see Vulpira we stop and stare at each other and then we go back to the fire I made and catch up on life.""
+ 
+ Scene 6 (rolled 4): ""I am thinking about how I can use stromy as bait to find food and to check if it is poisonous or just watch as animals try to eat him alive. ( don't judge he through a dagger that was poisonous at me there for muder is involved p.s I hold a grudge)""
+ 
+ Scene 9 (rolled 16): ""me and vulpira puls the people we gather and follow the trail of slime and try to get to the bottom of the problem.""
+ 
+ Scene 10 (rolled 19): ""I gather as many people as possible to go in to the forest as we hear the rumble we turn back and help the people prepare for battle or for whatever is coming.""
+ 
+ Scene 11 (rolled 4): ""I am saving Arca from frog people.""
+ 
+ Scene 15 (rolled 10): ""I make a bubble and go under water with Vulpira in shark from to check the structure.""
+ 
+ Scene 15 (rolled 17): ""I make a bubble to breath and go under water with Vulpira in shark from to check the structure realizing that it looks like the map I pull it out and let the others know""
+ 
+ Scene 18 (rolled 13): ""I pull the second lever.""
+ 
+ Scene 19 (rolled 15): ""I go through the door""
+ 
+ Scene 21 (rolled 8): ""I pull out my sword ready for a fight. then I take out my dager to throw at its head hoping it lands and kills it in one blow.""","Read your actions above. What objects, words, or kinds of moves do you see come up more than once? Write them here, or notice them and remember them.","Read your actions above as if you're reading a story someone else wrote. Then answer any of these that help you think:
+ 
+ 1. Which of your actions do you remember best? What was your character feeling when you wrote it?
+ 
+ 2. Which action surprised you when you read it back? Why?
+ 
+ 3. Who else was in the scene when each of these happened? What were they doing that you reacted to?
+ 
+ 4. What did your character want at the start of the campaign? Did that change by the end?
+ 
+ 5. What's a moment that happened in the campaign that you didn't write down in an action, but you remember? Maybe you were laughing, or surprised, or thinking something your character couldn't say out loud.
+ 
+ 6. If you had to give your character's whole arc a one-sentence summary, what would it be?
+ 
+ 7. What's one scene you'd want to write about first?",Book 4,False
+player08@example.com,Titus,"{""Email"":""player08@example.com"",""characterName"":""Titus"",""charname"":""Titus"",""classlevel"":""Fighter 1"",""background"":""An ex marine that was injured in combat."",""playername"":""player08"",""race"":""Human"",""alignment"":""Chaotic Neutral"",""xp"":""0"",""inspiration"":"""",""profbonus"":""2"",""ac"":""14"",""speed"":""30 ft"",""hpmax"":""17"",""hpcurrent"":""17"",""hptemp"":""0"",""hitdice"":""D 8"",""cp"":"""",""sp"":"""",""gp"":"""",""pp"":"""",""equipment"":""50 ft. rope. Energy pistol. Long range energy rifle. Medium armor. Combat axe."",""proficiencies"":""English and weapons Proficiencies."",""personality"":"""",""ideals"":"""",""bonds"":"""",""flaws"":"""",""features"":"""",""age"":""21"",""height"":""6'1"",""weight"":""170"",""eyes"":""blue"",""skin"":""tan"",""hair"":""jet black"",""appearance"":""He is an average male that is 6'1 except the only thing not average is a giant scar going across his face barely missing his right eye."",""allies"":""He has no allies except the people he goes with on adventures but as soon as the adventure ends they never see each other again."",""symbol"":""A lone wolf."",""backstory"":""He was born into a poor family but was abandoned when he was very young "",""addfeatures"":"""",""treasure"":"""",""attrs"":{""str"":16,""dex"":11,""con"":14,""int"":11,""wis"":9,""cha"":9},""saveProf"":{},""skillProf"":{},""passivePerception"":""9"",""initiative"":""+0"",""dSucc"":0,""dFail"":0,""attacks"":[{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""}]}",,2026-03-23T12:34:36.180Z,"Here is everything your character did, in order, in your own words:
+ 
+ Scene 2 (rolled 6): ""I build a fire and start dancing around it.""
+ 
+ Scene 2 (rolled 17): ""I bring along a 50 ft. rope. Energy pistol. Long range energy rifle. Medium armor. Combat axe. Then once I have everything I catch a crab and cook it on my fire.""
+ 
+ Scene 3 (rolled 14): ""I fish for the night to get enough food for the trip but to be safe I tie myself to the side of the boat. Then taking quick power naps as I fish.""
+ 
+ Scene 4 (rolled 9): ""I run and scream into the forest.""
+ 
+ Scene 4 (rolled 5): ""I try to cut open one of the killer plants to see if they are edible.""
+ 
+ Scene 5 (rolled 16): ""I pull out my energy pistol then shoot the Venus fly trap.""
+ 
+ Scene 6 (rolled 6): ""I climb a tree and pull down the mysterious cloth""
+ 
+ Scene 6 (rolled 1): ""Even though I can't come in I try to disguise myself with leaves, sticks, and anything else I can find. Then I slowly sneak into the village.""
+ 
+ Scene 6 (rolled 16): ""wdev acsw""
+ 
+ Scene 8 (rolled 13): ""I find stormy and beat up the dead guys body to release my anger.""
+ 
+ Scene 10 (rolled 12): ""I run out of the village Rambo style and just start shooting.""
+ 
+ Scene 11 (rolled 18): ""I climb up the village wall and start shooting all of the frogs with my energy rifle.""
+ 
+ Scene 13 (rolled 14): ""I investigate the dead repelamaids and find were they came from.""
+ 
+ Scene 15 (rolled 17): ""I try and find airtight materials to make a scuba mask so I can breath under water.(To check out the ugly concrete object)""
+ 
+ Scene 17 (rolled 8): ""I go through the left corridor.""
+ 
+ Scene 20 (rolled 5): ""Me and Stormy go forward through the sewers.""
+ 
+ Scene 21 (rolled 4): ""Whilst Nuij is giving the rat the beef jerky I start running back dragging Stormy along.""","Read your actions above. What objects, words, or kinds of moves do you see come up more than once? Write them here, or notice them and remember them.","Read your actions above as if you're reading a story someone else wrote. Then answer any of these that help you think:
+ 
+ 1. Which of your actions do you remember best? What was your character feeling when you wrote it?
+ 
+ 2. Which action surprised you when you read it back? Why?
+ 
+ 3. Who else was in the scene when each of these happened? What were they doing that you reacted to?
+ 
+ 4. What did your character want at the start of the campaign? Did that change by the end?
+ 
+ 5. What's a moment that happened in the campaign that you didn't write down in an action, but you remember? Maybe you were laughing, or surprised, or thinking something your character couldn't say out loud.
+ 
+ 6. If you had to give your character's whole arc a one-sentence summary, what would it be?
+ 
+ 7. What's one scene you'd want to write about first?",Book 4,False
+player15@example.com,Risa,"{""Email"":""player15@example.com"",""characterName"":""Risa"",""charname"":""Risa"",""classlevel"":""Druid"",""background"":""Tavern keep "",""playername"":""player15"",""race"":""Siren"",""alignment"":""Chaotic Good"",""xp"":"""",""inspiration"":"""",""profbonus"":""2"",""ac"":"""",""speed"":"""",""hpmax"":"""",""hpcurrent"":"""",""hptemp"":"""",""hitdice"":"""",""cp"":"""",""sp"":"""",""gp"":"""",""pp"":"""",""equipment"":""Trident, Grimoire, herbalist kit thing, pocket knife for emergencies. "",""proficiencies"":""Knows french, and can speak a little bit of Latin, and she's a great swimmer (obviously)"",""personality"":""Sassy, chaotic, spaces out a lot, and takes things too seriously, hates people who sugarcoat things, but she also doesn't like if they're brutally blunt."",""ideals"":""Idealizes drawing and making crafts, and also making everything (especially when she writes things) aesthetic."",""bonds"":""Siren song, the ocean/sea, rusalka (the creature formed when a siren's magic forces a person to drown)"",""flaws"":""Silence spells and also sometimes her spells might backfire if like, she overuses it or messes up a lil. So she basically needs to concentrate and lock in and stuff when she's casting spells or fighting."",""features"":""Fins for ears (still has them in her human form), wavy, coral pink to light pink hair (which is literally all the way down to her tail), tan skin, she wears a teal flower in her hair 24/7, and her tail is light blue to purple and the markings on it are dark purple (because she's kind of a koi fish), and she has a burn mark on her face on one side. She also has a human form, which is basically all this but minus the fish tail "",""age"":""20"",""height"":""5'2"",""weight"":""165"",""eyes"":""Purple"",""skin"":""Tan"",""hair"":""Coral pink to light pink"",""appearance"":""Fins for ears (still has them in her human form), wavy, coral pink to light pink hair (which is literally all the way down to her tail), tan skin, she wears a teal flower in her hair 24/7, and her tail is light blue to purple and the markings on it are dark purple (because she's kind of a koi fish), and she has a burn mark on her face on one side. She also has a human form, which is basically all this but minus the fish tail "",""allies"":""Lona and Lumi"",""symbol"":""Koi fish"",""backstory"":"""",""addfeatures"":""She can retract and take out her claws and she kinda has fangs too."",""treasure"":""Pearl bracelet thing, trident, sketchbook, and an amethyst ring. "",""attrs"":{""str"":13,""dex"":9,""con"":6,""int"":21,""wis"":16,""cha"":12},""saveProf"":{""int"":true,""wis"":true},""skillProf"":{""Animal Handling"":true,""Arcana"":true,""History"":true,""Insight"":true,""Investigation"":true,""Medicine"":true,""Nature"":true,""Perception"":true,""Religion"":true,""Survival"":true},""passivePerception"":""15"",""initiative"":""-1"",""dSucc"":0,""dFail"":0,""attacks"":[{""n"":""Siren Song"",""a"":"""",""d"":""AoE ""},{""n"":""Claw"",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""}]}",,2026-03-23T19:02:20.258Z,"Here is everything your character did, in order, in your own words:
+ 
+ Scene 2 (rolled 20): ""I go buy a bunch of seafood and my sketchbook, my clothes, the trident thingy I have (weapon), and uh, gold. Just in case. Also, I like, go to sleep, after like drawing for a bit cuz why not. :)""
+ 
+ Scene 3 (rolled 1): ""I'm following Lona around and poking her cuz why not, and she's asking Lona for candy because she's hungry and she needs glucose :)""
+ 
+ Scene 3 (rolled 1): ""I'm busy stalking Lona and trying to find out where her room is because I'm totally not interested in her. Then I get jealous when I see Lona talking to the captain because I see her talking to the Captain I forgot what his name was.""
+ 
+ Scene 4 (rolled 20): ""I start looking for Lona and Lumi because I'm totally not obsessed with Lona romantically. Then I look around the island for resources like food and water (not sea water Im prolly gonna die from that)""
+ 
+ Scene 5 (rolled 3): ""I find Lona and the others and the mysterious 6 foot bandage guy, and watch everyone slapping each other and stare at them like ""these guys are so weird"".""
+ 
+ Scene 6 (rolled 17): ""I flop dramatically onto the ground, transform into a siren (like with my tail or wtv), grab Lona's leg and start gnawing it. Cuz why not""
+ 
+ Scene 7 (rolled 8): ""I use Lona as a shield from the frogs by climbing onto her like a tree because I feel genuinely disgusted and terrified at the sight of the frog looking things.""
+ 
+ Scene 21 (rolled 13): ""I stab it with my trident.""","Read your actions above. What objects, words, or kinds of moves do you see come up more than once? Write them here, or notice them and remember them.","Read your actions above as if you're reading a story someone else wrote. Then answer any of these that help you think:
+ 
+ 1. Which of your actions do you remember best? What was your character feeling when you wrote it?
+ 
+ 2. Which action surprised you when you read it back? Why?
+ 
+ 3. Who else was in the scene when each of these happened? What were they doing that you reacted to?
+ 
+ 4. What did your character want at the start of the campaign? Did that change by the end?
+ 
+ 5. What's a moment that happened in the campaign that you didn't write down in an action, but you remember? Maybe you were laughing, or surprised, or thinking something your character couldn't say out loud.
+ 
+ 6. If you had to give your character's whole arc a one-sentence summary, what would it be?
+ 
+ 7. What's one scene you'd want to write about first?",Book 4,False
+player06@example.com,Lona,"{""Email"":""player06@example.com"",""characterName"":""Lona"",""charname"":""Lona"",""classlevel"":""Bard 1"",""background"":""Merchant"",""playername"":""player06"",""race"":""Elf"",""alignment"":""Chaotic Neutral"",""xp"":"""",""inspiration"":"""",""profbonus"":""2"",""ac"":"""",""speed"":""-"",""hpmax"":"""",""hpcurrent"":"""",""hptemp"":"""",""hitdice"":""-"",""cp"":"""",""sp"":"""",""gp"":"""",""pp"":"""",""equipment"":""Carries her Lute in a satchel across her back, pointed ears (obv), can easily make food without burning it, has a knife in a small pouch which is attached to the satchel"",""proficiencies"":""Knows Latin, works well with knives since she cooks food"",""personality"":""Flirtatious, Silly, Chaos inducing, Yapper, Blunt, Judgmental, Intp-omnivert"",""ideals"":""She believes that everyone is worth something, even though they seem to give nothing"",""bonds"":""Proving myself to the world"",""flaws"":""Easy to influence, threats (was abused when she was younger and gets scared about it)"",""features"":""Carries her Lute in a satchel across her back, pointed ears (obv), can easily make food without burning it"",""age"":""22 (human years)"",""height"":""6 ft"",""weight"":""Not telling shhhh (148 lbs"",""eyes"":""L-Red R-Pink"",""skin"":""Pale white (paper)"",""hair"":""Brown w red bangs"",""appearance"":""She wears a brown blazer style jacket, a black cropped shirt (for DND, she ripped it to make it like that cuz FASHUN), brown pants she sewed herself, sharp/shark like teeth\n\nMedium length hair, Brown w red bangs"",""allies"":""Lumi and Risa"",""symbol"":""Cat"",""backstory"":""She was smacked around a bit as a child, her mother was found out to be a not so kind person (killed her newborn brother and made it seem like SIDS), her father was a drink-oholic.\nShe is loud to make up for the loss of a good childhood."",""addfeatures"":""none (for rn)"",""treasure"":""cat shaped hat (light grey and darker grey striped), her Lute"",""attrs"":{""str"":13,""dex"":11,""con"":16,""int"":15,""wis"":16,""cha"":11},""saveProf"":{""str"":false,""dex"":true,""con"":false,""int"":false,""wis"":false,""cha"":true},""skillProf"":{""Acrobatics"":true,""Deception"":true,""Intimidation"":true,""Perception"":false,""Performance"":true,""Persuasion"":true,""Sleight of Hand"":true,""Stealth"":true},""passivePerception"":""13"",""initiative"":""+0"",""dSucc"":0,""dFail"":0,""attacks"":[{""n"":""Smash"",""a"":""-"",""d"":""Bludgeoning""},{""n"":""Knife"",""a"":""-"",""d"":""Slash/Stab""},{""n"":""Distraction"",""a"":""-"",""d"":""Defense""}]}","{""Email"":""player06@example.com"",""spellclass"":""-"",""spellability"":""-"",""spellsavedc"":"""",""spellatkbonus"":""-"",""cantrips"":[""-"",""-"",""-"",""-"",""-"",""-"",""---"",""-""],""spellLevels"":[{""level"":1,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false}]},{""level"":2,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-------"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""--"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false}]},{""level"":3,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":""--"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""--"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false}]},{""level"":4,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""--"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""--"",""prepared"":false}]},{""level"":5,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false}]},{""level"":6,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""--"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false}]},{""level"":7,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false}]},{""level"":8,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""--"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false}]},{""level"":9,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false},{""name"":""-"",""prepared"":false}]}]}",2026-03-23T19:06:59.313Z,"Here is everything your character did, in order, in your own words:
+ 
+ Scene 2 (rolled 1): ""Lona collects- 30 apples (10lbs), knife (3g), Lute, water jugs (2 per person on the trip) from home. Lona sends Lumi to collect/steal things. (They get candy and other stuff)""
+ 
+ Scene 3 (rolled 19): ""Drags the bags of candy to the boat, it super hard but Lona powers through. She also brings her personal items (30 apples (10lbs), knife (3g), Lute, water jugs (2 per person) from home.)""
+ 
+ Scene 3 (rolled 3): ""She goes to the man who had annoyed the bandaged man. ""who are you, are you the captain, you seem like one based on the outfit, do you like being a captain, have you seen whales in the water on your voyages?"" she continues asking questions and being unintentionally annoying, she then asks a bunch of questions one after another.""
+ 
+ Scene 4 (rolled 17): ""I drag Risa to my room for candy and snacks. When we arrive I pull out 2 cushions for us to sit on as we feast on the candy. I find some shrimp/fish crackers in the bag. I hand some of them to Risa forgetting that she is part fish.
+ ""Here's some yummy crackers Risaaaaa"" Lona hands 3 to Risa, not realizing that she is a fish. Unaware of the sinking ship.""
+ 
+ Scene 5 (rolled 9): """"uh hi? what are you guys doing? Why are you guys doing it? Do you guys like magical strawberries? Do you guys like candy?"" I ask to the mysterious people.""
+ 
+ Scene 5 (rolled 20): ""I wake up from the 'nap' (I fainted, remember?), my face hurts despite Tobert patching me up after breathing fire in my face. ""My face hurrttttttsssssss ugghhhhhhhhh"" I whine to Lumi and Risa""
+ 
+ Scene 6 (rolled 15): ""I stare at Toebert (Tobert) as he heals the creature. I look over at the now angered Lumi. ""Are you mad at me?"" I ask Lumi.""
+ 
+ Scene 6 (rolled 16): """"hey guyysssss let's follow the tie wearing guy...he seems like a nerd""I drags Risa off the ground. As we follow the bandaged man I drag Risa by her arm.""
+ 
+ Scene 6 (rolled 2): ""As we follow the bandaged man Risa is complaining about being dragged. I shove a (strawberry) lollipop into her mouth to silence her and avoid annoying the bandaged man. ""Your name's Kiro right..? well the guy your on, Tie thing.""""
+ 
+ Scene 8 (rolled 7): """"hi green thing. youre my friend now. We're having candy (soft tacos....as the vine/meme goes) later :O """"
+ 
+ Scene 10 (rolled 19): ""I start rolling towards the way I came from, hoping to make it bag to the group. I lowk forgot about the green haired guy""
+ 
+ Scene 11 (rolled 20): """"Uhh why are there frogs? Can I drop kick em?"" I say to Tie, but without his response I grab the nearest smallest frog and drop kick it.""
+ 
+ Scene 13 (rolled 12): """"what are these thingssss"" I stare at them, well their weird legs, trying to find out what they are cuz they have a fish head human body. I notice Lumi panicking so I toss candy at her head as I look at the fish thing.""
+ 
+ Scene 14 (rolled 4): """"Ooohhhhh looks like paper....yummy..wait no, I cant eat it. it might be useful.""""
+ 
+ Scene 16 (rolled 1): """"blub blub Risaaaa I'm a fishhhhhhhhh tooooooooooo""""
+ 
+ Scene 21 (rolled 4): ""Im dead guys, lowk my ghost is frantically looking for cheese :)""","Read your actions above. What objects, words, or kinds of moves do you see come up more than once? Write them here, or notice them and remember them.","Read your actions above as if you're reading a story someone else wrote. Then answer any of these that help you think:
+ 
+ 1. Which of your actions do you remember best? What was your character feeling when you wrote it?
+ 
+ 2. Which action surprised you when you read it back? Why?
+ 
+ 3. Who else was in the scene when each of these happened? What were they doing that you reacted to?
+ 
+ 4. What did your character want at the start of the campaign? Did that change by the end?
+ 
+ 5. What's a moment that happened in the campaign that you didn't write down in an action, but you remember? Maybe you were laughing, or surprised, or thinking something your character couldn't say out loud.
+ 
+ 6. If you had to give your character's whole arc a one-sentence summary, what would it be?
+ 
+ 7. What's one scene you'd want to write about first?",Book 3,False
+player17@example.com,tobert ropala,"{""Email"":""player17@example.com"",""characterName"":""tobert ropala "",""charname"":""tobert ropala "",""classlevel"":""ranger 1"",""background"":""ex soldier, now sells flowers and tea"",""playername"":""player17"",""race"":"" dragon born"",""alignment"":""Lawful Neutral"",""xp"":""0"",""inspiration"":"""",""profbonus"":""2"",""ac"":"""",""speed"":""30 Ft"",""hpmax"":""18"",""hpcurrent"":""18"",""hptemp"":"""",""hitdice"":"""",""cp"":"""",""sp"":"""",""gp"":""100"",""pp"":"""",""equipment"":""a longbow and 2 daggers"",""proficiencies"":""English"",""personality"":""very like unbelievably kind "",""ideals"":""kindness to all, and flowers, and tea"",""bonds"":""flowers and harmony"",""flaws"":""I'm way too kind"",""features"":""I can breather fire"",""age"":""24"",""height"":""5'10"",""weight"":""250 LB)"",""eyes"":""blue"",""skin"":""red scales"",""hair"":""I have no hair I'm a DRAGON"",""appearance"":""lean, red scales, flowers"",""allies"":"""",""symbol"":""flowers"",""backstory"":""he came from a fight obsessed family, and grew up as a soldier, nothing but fighting, and realized this job wasn't for him and at the age of 20 opened a tea/flower shop"",""addfeatures"":""I'm very sweet"",""treasure"":""flowers"",""attrs"":{""str"":17,""dex"":15,""con"":15,""int"":13,""wis"":15,""cha"":14},""saveProf"":{""str"":true,""dex"":true},""skillProf"":{""Acrobatics"":true,""Athletics"":true,""Stealth"":true,""Sleight of Hand"":true},""passivePerception"":""12"",""initiative"":""+2"",""dSucc"":0,""dFail"":0,""attacks"":[{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""}]}",,2026-03-23T19:09:38.274Z,"Here is everything your character did, in order, in your own words:
+ 
+ Scene 2 (rolled 20): ""I get like 8 plants, tea, and my bow, and my blades""
+ 
+ Scene 3 (rolled 3): ""I turn the corner huddling my plants, and examine what's happening.""
+ 
+ Scene 3 (rolled 10): ""my heart drops as I notice my plants might slip out so I put them in a highly elevated area and make tea with the water cuz I'm thirsty""
+ 
+ Scene 4 (rolled 14): ""I look around trying to find my plants but their GONE so I scream into the sky letting out a stupidly fat ball of fire""
+ 
+ Scene 4 (rolled 5): ""a sob under a tree wondering where my plants are, I haven't slept at all""
+ 
+ Scene 5 (rolled 14): ""I wander with my dried up tear glands and I see Titus being attacked by kiro so I walk up and smack him with my scaly hands""
+ 
+ Scene 6 (rolled 4): ""I check on lona and attempt to hand her a homemade bottle of homemade burn ointment ignoring the wacky scene near me""
+ 
+ Scene 6 (rolled 12): ""I clean up the broken glass and follow kiroarioroor at the same time cuz I'm js tuff like that""
+ 
+ Scene 7 (rolled 15): ""I make a torch while still following kiro""
+ 
+ Scene 8 (rolled 9): ""I ask kiro or tie (I lwk don't know) where we are and how close are we to the village""
+ 
+ Scene 11 (rolled 4): ""I try to tame a frog but I only know how to tame human eating plants""
+ 
+ Scene 12 (rolled 6): ""I raised my sword my sword at one of the mermaids reverse things and question if they wanna harm us or not (I still have no arm btw)""
+ 
+ Scene 14 (rolled 16): ""i continue my journey to look for my arm while also examining the papers""
+ 
+ Scene 15 (rolled 8): ""i take like 10 long plant things to stop the bleeding as i am about to black out from blood loss, i also make a bubble and head to the brick thing""
+ 
+ Scene 20 (rolled 15): ""I say lets go forward""
+ 
+ Scene 21 (rolled 1): ""I try to slash the other eye""","Read your actions above. What objects, words, or kinds of moves do you see come up more than once? Write them here, or notice them and remember them.","Read your actions above as if you're reading a story someone else wrote. Then answer any of these that help you think:
+ 
+ 1. Which of your actions do you remember best? What was your character feeling when you wrote it?
+ 
+ 2. Which action surprised you when you read it back? Why?
+ 
+ 3. Who else was in the scene when each of these happened? What were they doing that you reacted to?
+ 
+ 4. What did your character want at the start of the campaign? Did that change by the end?
+ 
+ 5. What's a moment that happened in the campaign that you didn't write down in an action, but you remember? Maybe you were laughing, or surprised, or thinking something your character couldn't say out loud.
+ 
+ 6. If you had to give your character's whole arc a one-sentence summary, what would it be?
+ 
+ 7. What's one scene you'd want to write about first?",Book 3,False
+player05@example.com,Vulpira SilentWood,"{""Email"":""player05@example.com"",""characterName"":""Vulpira SilentWood"",""charname"":""Vulpira SilentWood"",""classlevel"":""Druid Level 1"",""background"":""Sage"",""playername"":""Emma"",""race"":""Wood Elf"",""alignment"":""Neutral Good"",""xp"":""0"",""inspiration"":"""",""profbonus"":""2"",""ac"":"""",""speed"":""30 ft"",""hpmax"":"""",""hpcurrent"":"""",""hptemp"":"""",""hitdice"":"""",""cp"":"""",""sp"":"""",""gp"":"""",""pp"":"""",""equipment"":""Long bow and 4 small daggers"",""proficiencies"":""languages: Sylvan and English"",""personality"":""kind but doesn't trust all."",""ideals"":""to protect the forest with her life"",""bonds"":""The forest"",""flaws"":""she is scared of the newcomers to the island."",""features"":"""",""age"":""14"",""height"":""4'9\"""",""weight"":""100"",""eyes"":""Amber"",""skin"":""warm ivory"",""hair"":""Dark brown"",""appearance"":""She has brown arm bracers and brown baggy pants and a green top and has a quiver on her back and her daggers in her belt. with slight British accent."",""allies"":""Later in the game crimson and arca become ally's with vulpira."",""symbol"":""non"",""backstory"":""She grew up on the island and still lives there. She grew up in a band of foxes."",""addfeatures"":""non"",""treasure"":""non"",""attrs"":{""str"":16,""dex"":10,""con"":13,""int"":17,""wis"":15,""cha"":14},""saveProf"":{""dex"":true,""int"":true},""skillProf"":{""Acrobatics"":true,""Animal Handling"":false,""Athletics"":false,""Nature"":true,""Performance"":false,""Sleight of Hand"":true,""Stealth"":true,""Survival"":false,""Intimidation"":false,""Arcana"":true,""History"":true,""Investigation"":true,""Religion"":true},""passivePerception"":""12"",""initiative"":""+0"",""dSucc"":0,""dFail"":0,""attacks"":[{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""}]}",,2026-03-26T18:57:43.950Z,"Here is everything your character did, in order, in your own words:
+ 
+ Scene 2 (rolled 3): ""no action on island""
+ 
+ Scene 4 (rolled 2): ""I talk to crimson""
+ 
+ Scene 5 (rolled 20): ""Me and crimson head into the forest to find supply's. Me and crimson see the group of odd people who are hitting each other.""
+ 
+ Scene 6 (rolled 9): ""I ask what the bodies lying around are because I am curious.""
+ 
+ Scene 7 (rolled 10): ""I ask what the frog things are.""
+ 
+ Scene 8 (rolled 4): ""I go up to one of the frog creatures to investigate it.""
+ 
+ Scene 10 (rolled 16): ""me and crimson try to gather people to figure out where the green slime leads to.""
+ 
+ Scene 11 (rolled 11): ""I go up to one of the frogs and start interviewing it.""
+ 
+ Scene 13 (rolled 9): ""me and crimson investigate the repelamaids and why they came""
+ 
+ Scene 14 (rolled 5): ""I go with crimson""
+ 
+ Scene 21 (rolled 16): ""I try to kill the rat""","Read your actions above. What objects, words, or kinds of moves do you see come up more than once? Write them here, or notice them and remember them.","Read your actions above as if you're reading a story someone else wrote. Then answer any of these that help you think:
+ 
+ 1. Which of your actions do you remember best? What was your character feeling when you wrote it?
+ 
+ 2. Which action surprised you when you read it back? Why?
+ 
+ 3. Who else was in the scene when each of these happened? What were they doing that you reacted to?
+ 
+ 4. What did your character want at the start of the campaign? Did that change by the end?
+ 
+ 5. What's a moment that happened in the campaign that you didn't write down in an action, but you remember? Maybe you were laughing, or surprised, or thinking something your character couldn't say out loud.
+ 
+ 6. If you had to give your character's whole arc a one-sentence summary, what would it be?
+ 
+ 7. What's one scene you'd want to write about first?",Book 3,True
+player02@example.com,Nuij,"{""Email"":""player02@example.com"",""characterName"":""Nuij"",""charname"":""Nuij"",""classlevel"":""Rouge 1"",""background"":""Spy for criminals"",""playername"":""player02"",""race"":""Tiefling"",""alignment"":""Chaotic Evil"",""xp"":"""",""inspiration"":"""",""profbonus"":""2"",""ac"":""10"",""speed"":"""",""hpmax"":""9"",""hpcurrent"":""9"",""hptemp"":"""",""hitdice"":"""",""cp"":"""",""sp"":"""",""gp"":"""",""pp"":"""",""equipment"":""His weapon is The Dagger of the Death Lord."",""proficiencies"":""He’s fluent in German, Russian, and English obviously."",""personality"":""He behaves charming and perfect on the outside but on the inside, he's a cold-hearted, ruthless, and emotionless soul."",""ideals"":""He believes that you should only look out for yourself and that other people are disposable."",""bonds"":""His rizz and \""good\"" personality, at least on the outside."",""flaws"":""His abusive dad abused him, which is why he turned out how he did, which you can use as a threat to him to make him have those dramatic flashbacks."",""features"":""Racist to westerners, has telepathy (the reading minds one.) "",""age"":""22"",""height"":""6,1"",""weight"":""200 lbs"",""eyes"":""Blue"",""skin"":""White/tan"",""hair"":""A brown low taper fade"",""appearance"":""White, a sharp jawline, super muscular and lowk looks like Thor but with a low taper fade and modern clothing cause it's not like an undercover criminal is going to walk around in a suit of armor."",""allies"":""Shad Comrad, helps with crimes."",""symbol"":""A red triangle with a black dot in the middle."",""backstory"":""He comes from an abusive household where his dad abused Nuij and his younger sister, and he ran away at 16 to go and live undercover and bounced in and out of orphanages until he got released and bought a small place in a small shady area and became cold and emotionally isolated because of his trauma. He got a girlfriend but she dumped him for being too secretive and he used that for motivation to work harder."",""addfeatures"":""None."",""treasure"":""His weapon and a glove of his ex-girlfriend who dumped him for being too secretive, and now he uses that as motivation to work even harder."",""attrs"":{""str"":14,""dex"":18,""con"":12,""int"":16,""wis"":13,""cha"":13},""saveProf"":{""dex"":true,""int"":true},""skillProf"":{""Acrobatics"":true,""Arcana"":true,""History"":true,""Investigation"":true,""Nature"":true,""Religion"":true,""Sleight of Hand"":true,""Stealth"":true},""passivePerception"":""11"",""initiative"":""+4"",""dSucc"":0,""dFail"":0,""attacks"":[{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""}]}",,2026-04-06T18:37:44.577Z,"Here is everything your character did, in order, in your own words:
+ 
+ Scene 3 (rolled 8): ""I'm planning my next crime in my room on the boat""
+ 
+ Scene 4 (rolled 15): ""I realize I only have beef jerky and that I could be cooked so I try to make a weapon out of some of the hardened jerky and a few sharp rocks I see on the ground.""
+ 
+ Scene 5 (rolled 1): ""Beef Mjolnir attracted the attention of a wild animal and I realize I have the opportunity to have a companion so I try to tame it with some Beef""
+ 
+ Scene 6 (rolled 10): ""I didn't follow him and continue trying to find a pet/animal that will listen to me and do whatever I want and obey my every command.""
+ 
+ Scene 7 (rolled 9): ""I get bored and try to tame a wolf with my beef jerky because *ahem* Kiro's tie (no offense Kiro ur great) was being mean to me and I needed emotional support.""
+ 
+ Scene 10 (rolled 13): ""I get bored of hearing screaming coming from the ground and hear a loud rumbling, so I figure it's Rhogar so I follow it hoping to find their group. On my way I see a plant that looks like magic strawberries so I eat it.""
+ 
+ Scene 11 (rolled 19): ""At first I keep eating my Beef Jerky but then my ego gets the need to become the hero and I try to fight off 8 of the frogs single handedly...............um so yeah..........""
+ 
+ Scene 12 (rolled 14): ""I try to rizz up one of the remermaids to get them on our side and create an army of remermaids to work for us.""
+ 
+ Scene 21 (rolled 15): ""I throw beef jerky at the rat because it looks like it likes food.""","Read your actions above. What objects, words, or kinds of moves do you see come up more than once? Write them here, or notice them and remember them.","Read your actions above as if you're reading a story someone else wrote. Then answer any of these that help you think:
+ 
+ 1. Which of your actions do you remember best? What was your character feeling when you wrote it?
+ 
+ 2. Which action surprised you when you read it back? Why?
+ 
+ 3. Who else was in the scene when each of these happened? What were they doing that you reacted to?
+ 
+ 4. What did your character want at the start of the campaign? Did that change by the end?
+ 
+ 5. What's a moment that happened in the campaign that you didn't write down in an action, but you remember? Maybe you were laughing, or surprised, or thinking something your character couldn't say out loud.
+ 
+ 6. If you had to give your character's whole arc a one-sentence summary, what would it be?
+ 
+ 7. What's one scene you'd want to write about first?",Book 1,False
+player01@example.com,Stormy,"{""Email"":""player01@example.com"",""characterName"":""Stormy"",""charname"":""Stormy"",""classlevel"":""Rogue 1"",""background"":""Mercenary"",""playername"":""player01"",""race"":""Goblin"",""alignment"":""Chaotic Neutral"",""xp"":""0"",""inspiration"":"""",""profbonus"":""2"",""ac"":"""",""speed"":"""",""hpmax"":"""",""hpcurrent"":"""",""hptemp"":"""",""hitdice"":"""",""cp"":"""",""sp"":"""",""gp"":"""",""pp"":"""",""equipment"":""Poison dagger, poison arrows, crossbow that can shoot daggers, and Poison tipped sword. "",""proficiencies"":""English. "",""personality"":""Very mysterious..."",""ideals"":""Don't trust anyone unless they are trustworthy."",""bonds"":""Fighting. I want to become the strongest of all time. "",""flaws"":""I have a good side. "",""features"":""A blue, short goblin with no hair ."",""age"":""22"",""height"":""3 foot 10 "",""weight"":""75 lbs. "",""eyes"":""Orange"",""skin"":""Blue"",""hair"":""None. "",""appearance"":""Short blue goblin. "",""allies"":""Leucius Akmenon is my friend. "",""symbol"":"""",""backstory"":""The West. I lived in a small training hut that is very spacious. "",""addfeatures"":""N/A"",""treasure"":""I have a sword given to me by my father."",""attrs"":{""str"":16,""dex"":16,""con"":14,""int"":16,""wis"":11,""cha"":12},""saveProf"":{""int"":true,""str"":false,""dex"":true},""skillProf"":{""Deception"":false,""Stealth"":true,""Acrobatics"":true,""Arcana"":true,""History"":true,""Investigation"":true,""Nature"":true,""Sleight of Hand"":true,""Religion"":true},""passivePerception"":""10"",""initiative"":""+3"",""dSucc"":0,""dFail"":0,""attacks"":[{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""}]}",,2026-04-14T18:43:31.013Z,"Here is everything your character did, in order, in your own words:
+ 
+ Scene 2 (rolled 3): ""I buy poison from the store, and accidentally drop it.""
+ 
+ Scene 3 (rolled 10): ""I pass by the bickering voices, but ignore them. I try to find my room.""
+ 
+ Scene 4 (rolled 11): ""I stand up and groan, as I hit my head on the beach. I see Leucius near me, and wake him up.""
+ 
+ Scene 4 (rolled 1): ""I get really mad at Leucius, so I run over to him and give him a big smack on the face""
+ 
+ Scene 4 (rolled 15): ""I push Leuicus off of me and help him up. I tell him to help me find people.""
+ 
+ Scene 5 (rolled 2): ""I tell Leucius to follow me to the middle of the forest.""
+ 
+ Scene 5 (rolled 15): ""I firmly tell Leucius to follow me (not in a zesty way) so we can find other people and train.""
+ 
+ Scene 6 (rolled 13): ""I groan, wondering why I even followed him. I sneak into the village using my ninja skills""
+ 
+ Scene 6 (rolled 15): ""I laugh at the guy who I kicked in the balls and jump away from him and follow my ""friends"" to the village""
+ 
+ Scene 7 (rolled 18): ""I sneak back in with Titus to get revenge on that stupid elf who kicked us out!""
+ 
+ Scene 8 (rolled 4): ""I grab the dude's body because I need something to beat up on our journey!""
+ 
+ Scene 10 (rolled 6): """"I grumble as I see the mushrooms appear in the elf's place, and I collect some and put it in my bag.""""
+ 
+ Scene 11 (rolled 11): ""I help Titus to kill the froggies with my poison crossbow! :)""
+ 
+ Scene 12 (rolled 3): ""I ask titus to join me to kill the reverse mermaids""
+ 
+ Scene 13 (rolled 15): ""I want to investigate the dead repelemaids with Titus the GOAT 
+ (GOAT stands for greatest of all time btw) (btw stands for by the way btw)(btw stands for by the way btw)(btw stands for by the way btw)(btw stands for by the way btw)(btw stands for by the way btw) ok ill stop ;-;""
+ 
+ Scene 15 (rolled 14): ""I make a bubble like in the cartoons with my breath, and I float inside it! (please bigger than 13)""
+ 
+ Scene 18 (rolled 7): ""I pull the levers because there might be a prize 😄""
+ 
+ Scene 19 (rolled 2): ""I light one of my arrows on fire and shoot it at the web of ropes""","Read your actions above. What objects, words, or kinds of moves do you see come up more than once? Write them here, or notice them and remember them.","Read your actions above as if you're reading a story someone else wrote. Then answer any of these that help you think:
+ 
+ 1. Which of your actions do you remember best? What was your character feeling when you wrote it?
+ 
+ 2. Which action surprised you when you read it back? Why?
+ 
+ 3. Who else was in the scene when each of these happened? What were they doing that you reacted to?
+ 
+ 4. What did your character want at the start of the campaign? Did that change by the end?
+ 
+ 5. What's a moment that happened in the campaign that you didn't write down in an action, but you remember? Maybe you were laughing, or surprised, or thinking something your character couldn't say out loud.
+ 
+ 6. If you had to give your character's whole arc a one-sentence summary, what would it be?
+ 
+ 7. What's one scene you'd want to write about first?",Book 2,False
+player14@example.com,Leucius Akmenon,"{""Email"":""player14@example.com"",""characterName"":""Leucius Akmenon"",""charname"":""Leucius Akmenon"",""classlevel"":""Sorcerer 1"",""background"":""Captain"",""playername"":""player14"",""race"":""Tiefling"",""alignment"":""Chaotic Neutral"",""xp"":""0"",""inspiration"":"""",""profbonus"":""2"",""ac"":"""",""speed"":"""",""hpmax"":"""",""hpcurrent"":"""",""hptemp"":"""",""hitdice"":"""",""cp"":"""",""sp"":"""",""gp"":"""",""pp"":"""",""equipment"":""Always has food, carries a staff, has a wand, wear's robes. "",""proficiencies"":""Very good at the history of Laminar"",""personality"":""I do not like homosapiens"",""ideals"":""Never cheat a worthy opponent, Never spare a Foolish Tyrant"",""bonds"":""I am good friends with Stormy the Goblin"",""flaws"":""I am usually headfirst and do not think before saying or doing anything."",""features"":""Always serious, what I say will happen. I'm pretty frightening when I'm mad. "",""age"":""50"",""height"":""6 foot 7in"",""weight"":""237 pounds"",""eyes"":""blue"",""skin"":""red"",""hair"":""black"",""appearance"":""Muscular, vigilante. Red skinned so I'm frightening"",""allies"":""Stormy and me usually work together."",""symbol"":""The same emblem on "",""backstory"":""Im a westerner. "",""addfeatures"":""I can lift heavy weights. "",""treasure"":""I will not let anyone take control of my ship, or my money. "",""attrs"":{""str"":16,""dex"":14,""con"":16,""int"":13,""wis"":15,""cha"":15},""saveProf"":{""con"":true,""cha"":true},""skillProf"":{""Deception"":true,""Intimidation"":true,""Performance"":true,""Persuasion"":true},""passivePerception"":""12"",""initiative"":""+2"",""dSucc"":0,""dFail"":0,""attacks"":[{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""}]}","{""Email"":""player14@example.com"",""spellclass"":""Sorcerer"",""spellability"":""Charisma"",""spellsavedc"":""0"",""spellatkbonus"":""+0"",""cantrips"":["""","""","""","""","""","""","""",""""],""spellLevels"":[{""level"":1,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":2,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":3,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":4,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":5,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":6,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":7,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":8,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]},{""level"":9,""slotsTotal"":"""",""slotsExpended"":"""",""spells"":[{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false},{""name"":"""",""prepared"":false}]}]}",2026-04-21T18:40:41.480Z,"Here is everything your character did, in order, in your own words:
+ 
+ Scene 2 (rolled 1): ""I buy materials for the adventure and the ship Walk to store to get things for the adventure: 5 Flares, 2 Ship Headlights, 4 Buoys, 4 Life Vests, 8 Weapons: Spears, Swords, 4 Fishing Rods, 2 Harpoon, Food, 10 Root Beer Kegs, 3 Non-Alcoholic Pina Colada, 4 bottles of waterp proofer.""
+ 
+ Scene 3 (rolled 3): ""I ntry to sleep but Rhogar's snoring keeps me from falling asleep.""
+ 
+ Scene 3 (rolled 20): ""Being the ship Captain, I am trying to find the voices that are arguing.""
+ 
+ Scene 3 (rolled 13): ""I try to ignore the bickering noises, whilst my impatience.""
+ 
+ Scene 3 (rolled 16): ""I rush to the place where the water is rushing in and I grab a sleeping Rhogar and plug the hole with him""
+ 
+ Scene 4 (rolled 6): ""I rush to help Stormy up""
+ 
+ Scene 4 (rolled 15): ""I tell Stormy to leave him alone and we go into the jungle now to look for more people.""
+ 
+ Scene 5 (rolled 8): ""I tell Stormy to leave me alone and I go to find my precious Ship.""
+ 
+ Scene 5 (rolled 7): ""Reluctantly follow Stormy, but when I see the boar running at him I find a chance to slip away and go try to find my precious baby boat.""
+ 
+ Scene 6 (rolled 6): ""I try to find the others""
+ 
+ Scene 7 (rolled 12): ""I see a lot of ugly, slimey, humanoid, things that are either dead or sleeping on the ground from afar.""
+ 
+ Scene 8 (rolled 2): ""I realize I haven't eaten for a while so I decide to find any food that I can.""","Read your actions above. What objects, words, or kinds of moves do you see come up more than once? Write them here, or notice them and remember them.","Read your actions above as if you're reading a story someone else wrote. Then answer any of these that help you think:
+ 
+ 1. Which of your actions do you remember best? What was your character feeling when you wrote it?
+ 
+ 2. Which action surprised you when you read it back? Why?
+ 
+ 3. Who else was in the scene when each of these happened? What were they doing that you reacted to?
+ 
+ 4. What did your character want at the start of the campaign? Did that change by the end?
+ 
+ 5. What's a moment that happened in the campaign that you didn't write down in an action, but you remember? Maybe you were laughing, or surprised, or thinking something your character couldn't say out loud.
+ 
+ 6. If you had to give your character's whole arc a one-sentence summary, what would it be?
+ 
+ 7. What's one scene you'd want to write about first?",Book 1,False
+player03@example.com,Shad Comrad,"{""Email"":""player03@example.com"",""characterName"":""Shad Comrad"",""charname"":""Shad Comrad"",""classlevel"":""Sorcerer"",""background"":""Villain"",""playername"":""Aarav Sharma"",""race"":""Tiefling"",""alignment"":""Neutral Evil"",""xp"":""2"",""inspiration"":"""",""profbonus"":""2"",""ac"":"""",""speed"":"""",""hpmax"":"""",""hpcurrent"":"""",""hptemp"":"""",""hitdice"":"""",""cp"":""100"",""sp"":""100"",""gp"":""100"",""pp"":""100"",""equipment"":""Karambit knife, food, water, med kits, bandages, rope, staff."",""proficiencies"":""I speak Tiefling and human."",""personality"":""I am a really bad person I do bad things. I kill people from the west. But I can be good sometimes. (If I want to)"",""ideals"":""Everyone has a place and purpose in this world."",""bonds"":""My love for combat"",""flaws"":""I hate bugs. Sometimes I might pass out if I see one with more than 2 legs and eyes."",""features"":""I can heal really really fast."",""age"":""19"",""height"":""6'2"",""weight"":""120 lbs"",""eyes"":""black"",""skin"":""Pale"",""hair"":""black"",""appearance"":""I have pale skin, black hair, I wear an all white tuxedo and gloves. I wear white shoes, and a mask to cover my face."",""allies"":""Tiefling group."",""symbol"":""No symbol."",""backstory"":""I come from the east. And people from the west came and killed my parents. So now I go around killing and stealing things from the west people. I also like torturing them sometimes. :)"",""addfeatures"":""I can beld into the dark somehow. Even though What I wear is all white."",""treasure"":""My staff, and I carry all the ritches I steal."",""attrs"":{""str"":18,""dex"":11,""con"":15,""int"":12,""wis"":11,""cha"":15},""saveProf"":{""con"":true,""cha"":true},""skillProf"":{""Deception"":true,""Intimidation"":true,""Performance"":true,""Persuasion"":true},""passivePerception"":""10"",""initiative"":""+0"",""dSucc"":0,""dFail"":0,""attacks"":[{""n"":""False life, inflict wounds"",""a"":""1"",""d"":""Inflicting wounds""},{""n"":""fear, fly"",""a"":""1"",""d"":""fly""},{""n"":"""",""a"":"""",""d"":""""}]}",,2026-04-23T18:42:15.219Z,"Here is everything your character did, in order, in your own words:
+ 
+ Scene 3 (rolled 2): ""I go to my room. And put all my stuff there, I also try to see if there is a magical strawberry plant. And ask people if I can have all there magical strawberries""
+ 
+ Scene 4 (rolled 18): ""I found more people on the island who are not from the boat. I also found a coconut tree. And I set up a place to stay where there are about 10 coconut trees. Good food source. I also planted my straw berry and magical straw berry plants.""
+ 
+ Scene 5 (rolled 12): ""I get out of the sand and empty the sand out of my ears and mouth. Then I try to go to sleep. But I wake up in like 15 minutes because I start to get hungry. When I wake up I eat some magical strawberries. Because I just love them, I also find 3 chickens so I decide to use them for an infinite food source.""
+ 
+ Scene 7 (rolled 12): ""I was following Kiro’s group from the shadows until I saw this frog looking thing. It put its tongue on me and it looked like it wanted to eat me. So I decided to stab it in its head and throw it into the river. But then more frogs came so I cast an invisibility spell. So that nothing can see me for a while. I still wondered where everyone else was.""
+ 
+ Scene 10 (rolled 19): ""I found running water, and I was really thirsty in the cave so I drank the water. And as I was drinking the water I saw light through it. So this water source led to the surface. I swam up to the surface and I ended up in a lake. And that lake was right next to a village. So I decided to dry off and head to the village. Before I got out of the water I felt something slimy. And I knew it was a frog thingy, so I cast a spell to make me invisible so that I could escape. And once I got out of the water my invisibility spell wore off. So then I cast a fireball spell to unalive the frogs that are following me. Then I went to the village for a place to rest, and possibly regroup, to share the gold that I found in the cave. When I arrive at the village I see the guards looking worried and stuff like that. Then I feel a rumble, and I wonder what that could be.""
+ 
+ Scene 13 (rolled 8): ""I can't go underwater. And I already used all my magic, so I decide to restock on materials. I go to a store that sells magical strawberries, and I bought about 15 pounds worth of magical strawberries. I bought some food, and a cool looking plant witch the vender said it could give good luck.""
+ 
+ Scene 14 (rolled 3): ""I tried to go under water but then I lost air and swallowed a lot of water. And that water was salty so it made me dehydrated. And I was sinking, so I moved around a lot and Tobert saw me so he dragged me out. I decided to wait near the shore so if anyone needs anything from me. I could just give it to them. Without having them waste a lot of time getting it.""","Read your actions above. What objects, words, or kinds of moves do you see come up more than once? Write them here, or notice them and remember them.","Read your actions above as if you're reading a story someone else wrote. Then answer any of these that help you think:
+ 
+ 1. Which of your actions do you remember best? What was your character feeling when you wrote it?
+ 
+ 2. Which action surprised you when you read it back? Why?
+ 
+ 3. Who else was in the scene when each of these happened? What were they doing that you reacted to?
+ 
+ 4. What did your character want at the start of the campaign? Did that change by the end?
+ 
+ 5. What's a moment that happened in the campaign that you didn't write down in an action, but you remember? Maybe you were laughing, or surprised, or thinking something your character couldn't say out loud.
+ 
+ 6. If you had to give your character's whole arc a one-sentence summary, what would it be?
+ 
+ 7. What's one scene you'd want to write about first?",Book 3,False
+player09@example.com,Luminous (Lumi),"{""Email"":""player09@example.com"",""characterName"":""Luminous (Lumi)"",""charname"":""Luminous (Lumi)"",""classlevel"":""Druid"",""background"":""Healer, theif"",""playername"":""player09"",""race"":""Lab experiment, part firefly with a bit of anglerfish"",""alignment"":""True Neutral"",""xp"":"""",""inspiration"":"""",""profbonus"":""2"",""ac"":"""",""speed"":"""",""hpmax"":"""",""hpcurrent"":"""",""hptemp"":"""",""hitdice"":"""",""cp"":"""",""sp"":"""",""gp"":"""",""pp"":"""",""equipment"":""Pocket belt containing basic supplies, bioluminescent plants and a notebook, a stone lantern with fireflies inside held by a grass rope they use as a weapon, "",""proficiencies"":""Can mimic animals"",""personality"":""Reserved, nonchalant, introverted and quiet, struggles to express emotion normally (not very expressive) and feels an obligation to care but thinks they don't, unpredictable, cautious and sneaky"",""ideals"":""Focused on helping out to compensate for how \""unreal\"" and “numb” they are when left alone with their thoughts, observant of people’s level of threat, prefers odd solutions, casually takes whatever they need without apologies, deeply hates law enforcement and brutality, internally nihilistic"",""bonds"":""Nature, animals and the limited relationships they have"",""flaws"":""Glow can be detected (bad at hiding at night), the tooth in the back of their neck, bad eyesight, always needs to be or be near a light source, will probably trust a blunt, honest person who listens to them, doesn't trust people in uniform as much"",""features"":""Average height, long, thin but strong features, dark skin, pale warm silver hair, wide downcast glowing eyes (gold sclera, light yellow iris, neon cyan pupils, pure white slits), pale yellow droopy antennae, long droopy eyelashes, dimly glowing features (glaring if not contained, overwhelming if unleashed), glowing parts around skin, rarely smiles, a hooded top thing idk yet (ends shaped like firefly wings, star pendant chains) leather pocket belt, necklace with empty pendant, dark warm gray pants, and dark boots."",""age"":""23"",""height"":""5'9\"""",""weight"":""179 lbs"",""eyes"":""(Missing right eye) Gold, pale yellow, cyan, white (outer to inner)"",""skin"":""Dark brown"",""hair"":""Pale silver-cream"",""appearance"":""Average height, long, thin but strong features, dark skin, pale warm silver hair, wide downcast glowing eyes (gold sclera, light yellow iris, neon cyan pupils, pure white slits), pale yellow droopy antennae, long droopy eyelashes, softly glowing features (glaring if not contained, overwhelming if unleashed), glowing parts around skin, rarely smiles (not edgy just reserved), a hooded top thing idk yet (ends shaped like firefly wings, star pendant chains) leather pocket belt, necklace with empty pendant, dark warm gray pants, and dark boots."",""allies"":""Friends/business partners with Lona (Hannah's character)"",""symbol"":""No current faction\nFour-pointed star, lantern, firefly, anglerfish, tooth"",""backstory"":""Created in a lab and monitored in a \""natural\"" environment before being released in the West"",""addfeatures"":""Anglerfish tooth impaled in the back of their lower neck keeping them from their full light potential, needs to be or be near a light source and can't be in the dark for too long"",""treasure"":""The tooth, contents of their pocket belt"",""attrs"":{""str"":11,""dex"":18,""con"":10,""int"":13,""wis"":12,""cha"":10},""saveProf"":{""int"":false,""wis"":false},""skillProf"":{""Animal Handling"":true,""Arcana"":false,""History"":true,""Insight"":true,""Investigation"":true,""Medicine"":true,""Nature"":true,""Perception"":true,""Religion"":true,""Survival"":true},""passivePerception"":""13"",""initiative"":""+4"",""dSucc"":0,""dFail"":0,""attacks"":[{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""}]}",,2026-04-30T18:36:54.623Z,"Lumi prowled the boat searching for a stranger, hand casually on their lantern. After the shipwreck they stared at the water intensely for a long time, stole some strange darts they found floating in it, then searched the forest. They tried to drag Lona's 6'0"" body off the ground. She hid under a tree 'like a little creature' and watched the chaos with one eye. She flicked a dart at Tie's talking face. They tried to feed medicinal herbs to Tie as a test. They tried to light their lantern because fireflies wouldn't leave Kiro's 6'2"" head. They ran off alone, glowing, looking for vulnerable places to steal from. In Scene 11 They had a numb panic, clawing at a frog while tearing up plants, asking 'is the ground falling up?' In Scene 13 they had their breakdown: 'Anglerfish… my trembling has stopped, I pick up my newly-stained lantern and bleakly dredge myself towards the sea alone, for now complacent to my new state.' They threw almost all their treasure into the water, including her big pearl. Then they went underwater, found gold they had dropped, followed it down into an ugly chunk of concrete. In the final scene they threw their stolen dart at the rat. Their arc is the most uncanny in the campaign, and their writing is the most literary.","Read your actions above. What objects, words, or kinds of moves do you see come up more than once? Write them here, or notice them and remember them.","Read your actions above as if you're reading a story someone else wrote. Then answer any of these that help you think:
+ 
+ 1. Which of your actions do you remember best? What was your character feeling when you wrote it?
+ 
+ 2. Which action surprised you when you read it back? Why?
+ 
+ 3. Who else was in the scene when each of these happened? What were they doing that you reacted to?
+ 
+ 4. What did your character want at the start of the campaign? Did that change by the end?
+ 
+ 5. What's a moment that happened in the campaign that you didn't write down in an action, but you remember? Maybe you were laughing, or surprised, or thinking something your character couldn't say out loud.
+ 
+ 6. If you had to give your character's whole arc a one-sentence summary, what would it be?
+ 
+ 7. What's one scene you'd want to write about first?",Book 4,True
+player13@example.com,Max,"{""Email"":""player13@example.com"",""characterName"":""Max"",""charname"":""Max"",""classlevel"":""Rogue 1"",""background"":""Urchin"",""playername"":""player13"",""race"":""Homosapien"",""alignment"":""Chaotic Neutral"",""xp"":""0"",""inspiration"":"""",""profbonus"":""2"",""ac"":"""",""speed"":"""",""hpmax"":"""",""hpcurrent"":"""",""hptemp"":"""",""hitdice"":"""",""cp"":"""",""sp"":"""",""gp"":"""",""pp"":"""",""equipment"":"""",""proficiencies"":"""",""personality"":"""",""ideals"":""I believe in equality and peace (even if it comes from chaos) "",""bonds"":"""",""flaws"":""I'm low-key really aggressive for no reason. Like, I be punching people for little to no reason.\n"",""features"":""ANYTHING"",""age"":""16"",""height"":""5'5"",""weight"":""120"",""eyes"":""Purple"",""skin"":""White"",""hair"":""Straight, knee length black hair"",""appearance"":"""",""allies"":"""",""symbol"":"""",""backstory"":"""",""addfeatures"":"""",""treasure"":"""",""attrs"":{""str"":11,""dex"":12,""con"":12,""int"":16,""wis"":13,""cha"":11},""saveProf"":{""int"":true,""dex"":true},""skillProf"":{""Acrobatics"":true,""Arcana"":true,""History"":true,""Investigation"":true,""Nature"":true,""Religion"":true,""Sleight of Hand"":true,""Stealth"":true},""passivePerception"":""11"",""initiative"":""+1"",""dSucc"":0,""dFail"":0,""attacks"":[{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""},{""n"":"""",""a"":"""",""d"":""""}]}",,2026-04-27T18:57:38.366Z,"Here is everything your character did, in order, in your own words:
+ 
+ Scene 4 (rolled 2): ""I stare an odd looking tiefling holding a chunk of tied beef jerky""
+ 
+ Scene 4 (rolled 7): ""I grab the coconut from Shelby and start dancing""
+ 
+ Scene 5 (rolled 14): ""I steal Shelby's food and run away""
+ 
+ Scene 6 (rolled 10): ""I agree and punt Risa""
+ 
+ Scene 7 (rolled 12): ""I pick up one of the frogs, pet it, and smile creepily.""
+ 
+ Scene 9 (rolled 8): ""I'm still wandering in the forest looking for them""
+ 
+ Scene 19 (rolled 9): ""I take the water from the other room and put it on the rope.""
+ 
+ Scene 21 (rolled 13): ""I slice the rat in the eye with my dagger""","Read your actions above. What objects, words, or kinds of moves do you see come up more than once? Write them here, or notice them and remember them.","Read your actions above as if you're reading a story someone else wrote. Then answer any of these that help you think:
+ 
+ 1. Which of your actions do you remember best? What was your character feeling when you wrote it?
+ 
+ 2. Which action surprised you when you read it back? Why?
+ 
+ 3. Who else was in the scene when each of these happened? What were they doing that you reacted to?
+ 
+ 4. What did your character want at the start of the campaign? Did that change by the end?
+ 
+ 5. What's a moment that happened in the campaign that you didn't write down in an action, but you remember? Maybe you were laughing, or surprised, or thinking something your character couldn't say out loud.
+ 
+ 6. If you had to give your character's whole arc a one-sentence summary, what would it be?
+ 
+ 7. What's one scene you'd want to write about first?",Book 1,True
