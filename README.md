@@ -9,9 +9,11 @@ that independently outline the story from each character's perspective. A
 **production crew** of evaluation agents validates the result before a human
 assembles it into a book.
 
-This repo is **methodology + templates + manuals**. It contains no project
-content — you bring the characters and the story. It does bundle one optional
-browser tool (`tools/chess_narrative_engine.html`) for PGN-to-beat mapping.
+This repo is **methodology + templates + manuals**. You bring the characters
+and the story — the only content here is one anonymized example dataset
+(`examples/dnd-narrative/`) showing the kind of raw material a project
+produces. It also bundles one optional browser tool
+(`tools/chess_narrative_engine.html`) for PGN-to-beat mapping.
 
 ---
 
@@ -42,7 +44,8 @@ the creative material.
 | `templates/agents/` | Generic agent skeleton + the Enforcer prompt. |
 | `tools/chess_narrative_engine.html` | Optional browser tool: PGN in, draft beats out. |
 | `tools/CHESS_ENGINE_SPEC.md` | Design spec if you want to build a richer engine. |
-| `examples/` | One worked example showing a filled-in steward prompt. |
+| `examples/EXAMPLE_steward_prompt.md` | A worked example showing a filled-in steward prompt. |
+| `examples/dnd-narrative/` | An anonymized captured dataset (CSV) from a real classroom narrative game — example raw material a project produces. |
 
 ---
 
