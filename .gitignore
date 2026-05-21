@@ -1,0 +1,5 @@
+# Working files for a specific story project should live in their own repo,
+# not here. This repo is the reusable toolkit only.
+projects/
+*.local.*
+.DS_Store

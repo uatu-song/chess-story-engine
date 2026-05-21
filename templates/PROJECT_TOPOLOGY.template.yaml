@@ -1,0 +1,70 @@
+# PROJECT TOPOLOGY
+# The single-page index of a Chess Story Engine project.
+# Copy this file into your project, rename to PROJECT_TOPOLOGY.yaml, fill in.
+# Replace every {PLACEHOLDER}. Delete guidance comments when done.
+
+project:
+  title: "{PROJECT TITLE}"
+  director: "{AUTHOR NAME}"
+  run: 1                                  # increment for each steward run
+  status: "{setup | triplets | steward-run | evaluation | assembly}"
+
+# --- THE CHESS SCAFFOLD -------------------------------------------------
+scaffold:
+  game: "{e.g. White vs Black, event, year}"
+  pgn_file: "chess_game.pgn"
+  total_moves: { TOTAL }
+  result: "{1-0 White wins | 0-1 Black wins | 1/2-1/2 draw}"
+  phases:
+    - name: "Opening"
+      moves: "M1-M{n}"
+      narrative: "{what this phase covers}"
+    - name: "Middlegame"
+      moves: "M{n}-M{n}"
+      narrative: "{...}"
+    - name: "Crisis"
+      moves: "M{n}-M{n}"
+      narrative: "{...}"
+    - name: "Endgame"
+      moves: "M{n}-M{n}"
+      narrative: "{...}"
+
+# --- FACTIONS -----------------------------------------------------------
+factions:
+  white:
+    label: "{name of the side playing White}"
+    outcome: "{wins | loses}"
+  black:
+    label: "{name of the side playing Black}"
+    outcome: "{wins | loses}"
+  unaligned: [ "{characters on no side}" ]
+
+# --- CHARACTERS ---------------------------------------------------------
+# One entry per character with a steward.
+characters:
+  - name: "{CHARACTER NAME}"
+    faction: "{white | black | unaligned}"
+    triplet: [ "{piece 1}", "{piece 2}", "{piece 3}" ]
+    owns_moves: [ "M{n}", "M{n}" ]
+    convergence_anchor: false             # true for exactly one character
+
+# --- CONVERGENCE POINTS -------------------------------------------------
+convergence_points:
+  - move: "M{n}"
+    title: "{NAME OF THE BEAT}"
+    stewards: [ "{character}", "{character}" ]
+    anchor: "{character who writes first}"
+
+# --- LOCKED ENDPOINTS ---------------------------------------------------
+# Mirror of CANON_CONSTRAINTS.md — the outcomes the story may not contradict.
+locked_endpoints:
+  - "{non-negotiable outcome}"
+
+# --- ARTIFACT INDEX -----------------------------------------------------
+artifacts:
+  move_metaphor_table: "MOVE_METAPHOR_TABLE.md"
+  canon: "CANON_CONSTRAINTS.md"
+  triplets: "TRIPLET_ASSIGNMENTS.md"
+  pawn_arcs: "PAWN_ARCS.md"               # omit if no pawn triplets
+  shared_preamble: "SHARED_PREAMBLE.md"
+  steward_outputs_dir: "./run1/"
